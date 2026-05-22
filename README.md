@@ -77,7 +77,11 @@ Guest visitors always see the original prices defined in the product catalog, wh
 **Plugin slug:** `unique_customer_price_product_wise_for_woocommerce
 
 ## Company Details
+
 **Author**   : Akhilesh Maurya 
+
 **Company**  : https://designswow.com
+
 **Email**    : designswowindia@gmail.com | info@designswow.com
+
 **Download** : https://drive.google.com/file/d/1WkdtLJT8HQW1SKXPoCwBCnoNpkJL2YfB/view?usp=sharing
